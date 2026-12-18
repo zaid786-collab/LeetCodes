@@ -275,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/zaid786-collab/LeetCode/tree/master/0002-add-two-numbers) |
 | [0148-sort-list](https://github.com/zaid786-collab/LeetCode/tree/master/0148-sort-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/zaid786-collab/LeetCode/tree/master/0237-delete-node-in-a-linked-list) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/zaid786-collab/LeetCode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Number Theory
 |  |
